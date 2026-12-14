@@ -21,15 +21,14 @@ Estudante de Engenharia da Computação no Centro de Informática da UFPB, com f
 
 ## 📊 Contribuições
 
-**473 contribuições no último ano** no GitHub.
+Meu total de contribuições e atividade no GitHub, atualizado automaticamente a cada novo commit/contribuição:
+
+![Estatísticas do GitHub de joaoVitor-amaro](https://github-readme-stats.vercel.app/api?username=joaoVitor-amaro&show_icons=true&include_all_commits=true&count_private=true)
 
 ## 🚀 Projetos
 
 - **[SmartStore_system](https://github.com/joaoVitor-amaro/SmartStore_system)** — Plataforma de e-commerce full stack com API REST em Spring Boot e front-end em React. _Stack: Java, Spring Boot, React, JavaScript._
-- **[LibTrack](https://github.com/joaoVitor-amaro/LibTrack)** — API REST back-end do sistema de biblioteca SystemLibrary. _Stack: Java, Spring Boot._
-- **[enetrix-frontend](https://github.com/joaoVitor-amaro/enetrix-frontend)** — Painel de atendimento com chatbot. _Stack: React, JavaScript._
 - **[radio-catita-no-ar](https://github.com/joaoVitor-amaro/radio-catita-no-ar)** — Serviço confiável de mensagens sobre sockets UDP, desenvolvido na disciplina de Redes de Computadores I da UFPB. _Stack: Python._
-- **[pokedex](https://github.com/joaoVitor-amaro/pokedex)** — Aplicação web Pokédex. _Stack: JavaScript._
 - **[mini-http-server](https://github.com/joaoVitor-amaro/mini-http-server)** — Servidor HTTP desenvolvido em C++. _Stack: C++._
 
 ## 📫 Contato
