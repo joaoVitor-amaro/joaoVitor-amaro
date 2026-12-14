@@ -1,6 +1,6 @@
 # Olá, eu sou o João Vitor 👋
 
-Estudante de Engenharia da Computação no Centro de Informática da UFPB, com foco em desenvolvimento back-end com Java e Spring Boot. Busco uma oportunidade de estágio em TI, presencial em João Pessoa/PB ou remota.
+Estudante de Engenharia da Computação no Centro de Informática da UFPB, com foco em desenvolvimento back-end com Java e Spring Boot.
 
 ## 🛠️ Stacks
 
