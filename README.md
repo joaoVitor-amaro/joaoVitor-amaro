@@ -21,8 +21,6 @@ Estudante de Engenharia da Computação no Centro de Informática da UFPB, com f
 
 ## 📊 Contribuições
 
-Meu total de contribuições e atividade no GitHub, atualizado automaticamente a cada novo commit/contribuição:
-
 ![Estatísticas do GitHub de joaoVitor-amaro](https://github-readme-stats.vercel.app/api?username=joaoVitor-amaro&show_icons=true&include_all_commits=true&count_private=true)
 
 ## 🚀 Projetos
